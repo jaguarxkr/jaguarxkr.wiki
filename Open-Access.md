@@ -18,8 +18,8 @@ Open access is the free, unrestricted online access to the results of scholarly 
 * Article is freely available on the platform.
 
 ### Green OA
-*Depositing articles in an OA repository
-*Article is made freely available but somewhere other than the publisher’s website, e.g. in a subject or university repository, or the author’s homepage.
+* Depositing articles in an OA repository
+* Article is made freely available but somewhere other than the publisher’s website, e.g. in a subject or university repository, or the author’s homepage.
 
 ### Creative Commons
 **Key Terms**
