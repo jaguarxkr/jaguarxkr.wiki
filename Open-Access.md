@@ -7,7 +7,7 @@
 1. Conclusion
 
 # What is Open Access?
-Open access is the free, unrestricted online access to the results of scholarly research, free of charges, most copyright and licensing restrictions. Removes barriers such as subscription, licensing fees, pay-per-view fees.Sometimes associated with an Article Processing Charge(APC). Article is freely available on current platform.  CC  license allows unrestricted reuse of the article providing the author(s) and original source are properly cited.
+[Open Access](www.webmd.com/skin-problems-and-treatments/tc/athletes-foot-topic-overview.) is the free, unrestricted online access to the results of scholarly research, free of charges, most copyright and licensing restrictions. Removes barriers such as subscription, licensing fees, pay-per-view fees.Sometimes associated with an Article Processing Charge(APC). Article is freely available on current platform.  CC  license allows unrestricted reuse of the article providing the author(s) and original source are properly cited.
 
 
 # A Path Towards  Open Access
